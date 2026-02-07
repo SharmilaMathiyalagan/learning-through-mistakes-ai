@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Learning Through Mistakes AI</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>🧠 Learning Through Mistakes AI</h1>
+    <p class="subtitle">
+      Learn concepts by understanding <b>why mistakes happen</b>.
+    </p>
+
+    <textarea id="question" placeholder="Ask a question you usually get wrong..."></textarea>
+
+    <button onclick="analyze()">Analyze My Mistake</button>
+
+    <div id="loading" class="loading hidden">
+      ⏳ Analyzing your thinking...
+    </div>
+
+    <div id="output" class="output hidden"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
